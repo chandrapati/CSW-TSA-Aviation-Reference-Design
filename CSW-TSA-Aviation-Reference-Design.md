@@ -911,10 +911,10 @@ The practical consequence for a CSW rollout:
 | Framework | Relationship |
 |---|---|
 | [TSA Rail Cybersecurity](https://github.com/chandrapati/CSW-TSA-Rail-Reference-Design) | Sibling surface-mode design. DHS stated the aviation requirements parallel the pipeline and rail directives, so the rail design is the closest clause-level analog — with the caveats in §1.1 |
-| [TSA Pipeline Security Directive](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Technical-Runbook.md) | The original performance-based model this series extends |
+| [TSA Pipeline Security Directive](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Reference-Design.md) | The original performance-based model this series extends |
 | [NIST 800-53](https://github.com/chandrapati/CSW-NIST-800-53-Reference-Design) | AC-4, SC-7, CA-7, RA-5, SI-4 underpin the four measures; TSA's framing aligns to the NIST Cybersecurity Framework |
-| [IEC 62443](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/IEC-62443/CSW-IEC62443-Technical-Runbook.md) | Zones and conduits — the engineering vocabulary behind the segmentation measure, relevant for airport OT |
-| [NIST 800-207 (Zero Trust)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) | Default-deny and per-flow authorization as the architectural direction |
+| [IEC 62443](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/IEC-62443/CSW-IEC62443-Reference-Design.md) | Zones and conduits — the engineering vocabulary behind the segmentation measure, relevant for airport OT |
+| [NIST 800-207 (Zero Trust)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) | Default-deny and per-flow authorization as the architectural direction |
 
 ---
 
